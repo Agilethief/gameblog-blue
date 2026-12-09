@@ -10,6 +10,6 @@ tags:
 description: Introducing the Blue Beanie Games portfolio and development blog.
 ---
 
-Welcome to the Blue Beanie Games site. This is where upcoming projects, development progress, prototypes, and lessons from the studio will be documented.
+Welcome to the Blue Beanie Games site. This is where upcoming projects, development progress, prototypes, and lessons will be documented.
 
 Check back soon for new posts and project updates.

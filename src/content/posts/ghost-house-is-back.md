@@ -3,7 +3,7 @@ author: Blue Beanie Games
 pubDatetime: 2026-12-08T23:52:45.481+11:00
 title: Ghost House Is Back — And the Work Continues
 featured: true
-draft: false
+draft: true
 tags:
   - announcement
   - game-development
